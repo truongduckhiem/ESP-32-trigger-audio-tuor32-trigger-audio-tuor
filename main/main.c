@@ -86,7 +86,6 @@ void load_config() {
     fclose(f);
     ESP_LOGI(TAG, "Tong so diem: %d", point_count);
 }
-
 //2. WEB
 static esp_err_t config_get_handler(httpd_req_t *req) {
     // 1. Gửi Header + Script 
